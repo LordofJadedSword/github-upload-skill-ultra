@@ -1,0 +1,5 @@
+interface:
+  display_name: "github-upload skill ultra"
+  short_description: "通过 GitHub 核对远端分支、Tag 和 Release，审查本地项目并推送发版。"
+  icon_small: "./assets/github.svg"
+  icon_large: "./assets/github.svg"

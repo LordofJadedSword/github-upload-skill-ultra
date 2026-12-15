@@ -1,0 +1,13 @@
+{
+  "version": "1.0.2",
+  "interface": {
+    "displayName": "github-upload skill ultra",
+    "shortDescription": "核对远端分支、Tag 和 Release，审查并发布本地项目。",
+    "logo": "./skills/github-upload-skill-ultra/assets/github.svg",
+    "composerIcon": "./skills/github-upload-skill-ultra/assets/github.svg"
+  },
+  "apps": "./.app.json",
+  "skills": "./skills/",
+  "description": "结合 GitHub 远端状态核验和本地审查、推送与发版",
+  "name": "github-upload-skill-ultra"
+}
